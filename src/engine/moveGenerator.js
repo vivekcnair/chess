@@ -2,9 +2,6 @@ function isWhite(piece) {
   return piece && piece === piece.toUpperCase();
 }
 
-function isBlack(piece) {
-  return piece && piece === piece.toLowerCase();
-}
 
 function inBounds(row, col) {
   return row >= 0 && row < 8 &&
